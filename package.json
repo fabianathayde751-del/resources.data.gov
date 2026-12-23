@@ -1,7 +1,7 @@
 {
     "name": "@gsa/resources-data-gov",
     "version": "1.0.0",
-    "description": "",
+    "description": "Federal resources and data services documentation for Data.gov.",
     "main": "index.js",
     "private": true,
     "engines": {
